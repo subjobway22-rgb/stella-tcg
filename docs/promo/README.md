@@ -2,7 +2,7 @@
 
 **너의 응원으로, 무대를 뒤집어.**
 
-[게임 다운로드](https://github.com/subjobway22-rgb/stella-tcg/releases/download/v0.5.1/STARDUST-ARENA-PC-0.5.1.zip) · [게임 소개](../../README.md)
+[최신 Windows 버전 받기](https://github.com/subjobway22-rgb/stella-tcg/releases/latest) · [게임 소개](../../README.md)
 
 대표 배너는 게임 내 사용자 그림을 참고해 생성한 홍보용 일러스트입니다. 나머지 세 이미지는 실제 0.5.1 게임 실행 화면입니다.
 

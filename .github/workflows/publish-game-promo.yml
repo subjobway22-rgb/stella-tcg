@@ -4,6 +4,11 @@ on:
     branches: [main]
     paths: [release/promo.json, .github/workflows/publish-game-promo.yml]
   workflow_dispatch:
+    inputs:
+      update_release_notes:
+        description: Update the promotional section of this version’s release notes
+        type: boolean
+        default: false
 permissions:
   contents: write
 concurrency:
@@ -35,22 +40,22 @@ jobs:
               assert hashlib.sha256(data).hexdigest()==asset['sha256'], asset['name']
               assert data[:2]==b'\xff\xd8', 'Expected JPEG'
               (target/asset['name']).write_bytes(data)
-          pathlib.Path('README.md').write_text(manifest['readme'],encoding='utf-8')
           pathlib.Path('docs/promo').mkdir(parents=True,exist_ok=True)
           pathlib.Path('docs/promo/README.md').write_text(manifest['gallery'],encoding='utf-8')
           PY
-      - name: Publish repository introduction and screenshots
+      - name: Publish promotional gallery and screenshots
         shell: bash
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add media README.md docs/promo/README.md
+          git add media docs/promo/README.md
           if ! git diff --cached --quiet; then
-            git commit -m 'Update game introduction and promotional images'
+            git commit -m 'Update promotional gallery and images'
             git push origin HEAD:main
           fi
-      - name: Add images to the existing download release
+      - name: Update promotional release notes on request
+        if: github.event_name == 'workflow_dispatch' && inputs.update_release_notes
         env:
           GH_TOKEN: ${{ github.token }}
         shell: bash

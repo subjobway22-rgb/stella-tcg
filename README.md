@@ -1,13 +1,34 @@
 # STARDUST ARENA
 
-스텔라이브 팬게임 · Windows PC 카드 배틀
+스텔라이브 팬게임 · 아이돌과 팬이 함께 만드는 카드 배틀
 
-[![스타더스트 아레나 — 너의 응원으로, 무대를 뒤집어. 홍보용 키비주얼](media/0.5.1/hero.jpg)](https://github.com/subjobway22-rgb/stella-tcg/releases/download/v0.5.2/STARDUST-ARENA-PC-0.5.2.zip)
+[![스타더스트 아레나 — 너의 응원으로, 무대를 뒤집어.](media/0.5.1/hero.jpg)](https://stardust-arena-play.subjobway.chatgpt.site/)
 
-## 지금 플레이하기
+## [아이폰 · PC에서 바로 플레이](https://stardust-arena-play.subjobway.chatgpt.site/)
+
+Safari 또는 Chrome에서 열고 휴대폰은 가로로 돌린 뒤 **게임 시작**을 누르세요. 첫 실행 시 약 225MB를 내려받으므로 Wi-Fi를 권장합니다.
+
+### 0.6.0 공개 플레이테스트
+
+| 플랫폼 | 실행 방법 |
+| --- | --- |
+| [iPhone · 웹](https://stardust-arena-play.subjobway.chatgpt.site/) | 설치 없이 브라우저에서 시작 |
+| [Windows 64비트](https://github.com/subjobway22-rgb/stella-tcg/releases/download/v0.6.0/TwinStage-Windows.zip) | ZIP 전체를 풀고 `StardustArena.exe` 실행 |
+| [Android](https://github.com/subjobway22-rgb/stella-tcg/releases/download/v0.6.0/TwinStage-Android.apk) | APK를 내려받아 설치 |
+| [로컬 웹 서버용 ZIP](https://github.com/subjobway22-rgb/stella-tcg/releases/download/v0.6.0/TwinStage-Web.zip) | 압축을 풀고 사용방법.txt 확인 |
+
+[0.6.0 업데이트 내역 및 파일 검증 정보](https://github.com/subjobway22-rgb/stella-tcg/releases/tag/v0.6.0)
+
+유니와 후야 중 한 명을 고르고 스타터 덱으로 첫 무대에 도전하세요. 내 무대 왼쪽 위에서 힌트를 열 수 있습니다. 경연이 끝나면 스텔라 포인트가 줄어드는 모습을 무대에서 바로 확인하세요.
+
+**0.6.0은 AI 대전과 모의 랭크를 지원합니다.** 진행 상황은 각 기기와 브라우저에 별도로 저장됩니다. 브라우저의 사이트 데이터를 삭제하면 저장 기록도 사라질 수 있습니다. 기존 온라인 계정 및 랭크와 연동되지 않습니다.
+
+---
+
+## Windows 온라인 대전 · 기존 0.5.2
 
 **[Windows PC 0.5.2 다운로드 · ZIP 약 323MB](https://github.com/subjobway22-rgb/stella-tcg/releases/download/v0.5.2/STARDUST-ARENA-PC-0.5.2.zip)**  
-[최신 릴리스 · 업데이트 내용](https://github.com/subjobway22-rgb/stella-tcg/releases/tag/v0.5.2) · [홍보 이미지 모음](docs/promo/README.md)
+[0.5.2 릴리스 · 업데이트 내용](https://github.com/subjobway22-rgb/stella-tcg/releases/tag/v0.5.2) · [홍보 이미지 모음](docs/promo/README.md)
 
 **팬과 함께 아이돌을 강화하고, 한 차례 3장의 카드로 승부하세요.**
 
@@ -52,7 +73,7 @@
 
 ![0.5.1 실제 로비 — 아이돌 프로필과 무대 시작, 덱 편집, 카드 보관함, 카드 뽑기, 성장·보상 메뉴](media/0.5.1/lobby.jpg)
 
-## 실행 방법
+## 0.5.2 실행 방법
 
 1. ZIP 파일을 내려받아 **폴더 전체를 압축 해제**합니다.
 2. 폴더 안의 **STARDUST Launcher.exe**를 실행합니다.
